@@ -1,0 +1,3 @@
+units("mm")
+box_part = box(60, 40, 30) | bevel(vertical, 2) | shell(2.5, open_top=true)
+lid = box(60, 40, 4) | bevel(vertical, 2) | move(75, 0, 0)

@@ -1,0 +1,2 @@
+unidades("mm")
+peca = caixa(80, 50, 8) | chanfro(verticais, 3) | furo(cilindro(10, 20))

@@ -1,0 +1,8 @@
+/target
+*.stl
+*.glb
+*.step
+*.3mf
+*.obj
+*.png
+*.svg
